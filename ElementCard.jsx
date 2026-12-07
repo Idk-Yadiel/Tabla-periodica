@@ -1,0 +1,4 @@
+import { motion } from 'framer-motion';
+import { colorFor } from './elements.js';
+export default function ElementCard({element,onSelect,active,dim,style}) { return <motion.button layout type="button" aria-label={`${element.number} ${element.spanish}`} className={`element-card ${active?'is-active':''} ${dim?'is-dim':''}`} style={{'--family':colorFor(element.family),gridColumn:element.xpos,gridRow:element.ypos+1,...style}} onClick={()=>onSelect(element)} whileHover={{y:-8,scale:1.09,zIndex:3}} whileTap={{scale:.96}} transition={{type:'spring',stiffness:360,damping:23}}><span className="atomic-number">{element.number}</span><span className="element-symbol">{element.symbol}</span><span className="element-name">{element.spanish}</span><span className="element-mass">{Number(element.atomic_mass).toPrecision(4)}</span></motion.button> }
+

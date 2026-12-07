@@ -1,0 +1,474 @@
+[
+  {
+    "number": 1,
+    "summary": "El hidrógeno es un elemento químico con símbolo químico H y número atómico 1. Con un peso atómico de 1,00794 u, el hidrógeno es el elemento más ligero de la tabla periódica. Su forma monoatómica (H) es la sustancia química más abundante en el Universo y constituye aproximadamente el 75% de toda la masa bariónica."
+  },
+  {
+    "number": 2,
+    "summary": "El helio es un elemento químico con símbolo He y número atómico 2. Es un gas monoatómico incoloro, inodoro, insípido, no tóxico, inerte y que encabeza el grupo de los gases nobles en la tabla periódica. Sus puntos de ebullición y fusión son los más bajos entre todos los elementos."
+  },
+  {
+    "number": 3,
+    "summary": "El litio (del griego: λίθος lithos, \"piedra\") es un elemento químico con el símbolo Li y número atómico 3. Es un metal blando, de color blanco plateado, que pertenece al grupo de elementos químicos de los metales alcalinos. En condiciones normales es el metal más ligero y el elemento sólido menos denso."
+  },
+  {
+    "number": 4,
+    "summary": "El berilio es un elemento químico con símbolo Be y número atómico 4. Se crea mediante nucleosíntesis estelar y es un elemento relativamente raro en el universo. Es un elemento divalente que se encuentra naturalmente sólo en combinación con otros elementos minerales."
+  },
+  {
+    "number": 5,
+    "summary": "El boro es un elemento químico metaloide de símbolo B y número atómico 5. Producido íntegramente por espalación de rayos cósmicos y supernovas y no por nucleosíntesis estelar, es un elemento de baja abundancia tanto en el sistema solar como en la corteza terrestre. El boro se concentra en la Tierra debido a la solubilidad en agua de sus compuestos naturales más comunes, los minerales borato."
+  },
+  {
+    "number": 6,
+    "summary": "El carbono (del latín: carbo \"carbón\") es un elemento químico con símbolo C y número atómico 6. En la tabla periódica, es el primero (fila 2) de seis elementos en la columna (grupo) 14, que tienen en común la composición de su capa electrónica externa. No es metálico y tetravalente, lo que deja cuatro electrones disponibles para formar enlaces químicos covalentes."
+  },
+  {
+    "number": 7,
+    "summary": "El nitrógeno es un elemento químico de símbolo N y número atómico 7. Es el pnictógeno más ligero y a temperatura ambiente es un gas diatómico transparente e inodoro. El nitrógeno es un elemento común en el universo, estimado en aproximadamente el séptimo lugar en abundancia total en la Vía Láctea y el Sistema Solar."
+  },
+  {
+    "number": 8,
+    "summary": "El oxígeno es un elemento químico con símbolo O y número atómico 8. Es miembro del grupo calcógeno en la tabla periódica y es un no metal altamente reactivo y un agente oxidante que forma fácilmente compuestos (en particular óxidos) con la mayoría de los elementos. En masa, el oxígeno es el tercer elemento más abundante en el universo, después del hidrógeno y el helio."
+  },
+  {
+    "number": 9,
+    "summary": "El flúor es un elemento químico con símbolo F y número atómico 9. Es el halógeno más ligero y existe como un gas diatómico de color amarillo pálido altamente tóxico en condiciones estándar. Al ser el elemento más electronegativo, es extremadamente reactivo: casi todos los demás elementos, incluidos algunos gases nobles, forman compuestos con flúor."
+  },
+  {
+    "number": 10,
+    "summary": "El neón es un elemento químico de símbolo Ne y número atómico 10. Se encuentra en el grupo 18 (gases nobles) de la tabla periódica. El neón es un gas monoatómico incoloro, inodoro e inerte en condiciones estándar, con aproximadamente dos tercios de la densidad del aire."
+  },
+  {
+    "number": 11,
+    "summary": "El sodio /ˈsoʊdiəm/ es un elemento químico con símbolo Na (del griego antiguo Νάτριο) y número atómico 11. Es un metal blando, de color blanco plateado y altamente reactivo. En la tabla periódica está en la columna 1 (metales alcalinos) y comparte con los otros seis elementos de esa columna que tiene un solo electrón en su capa exterior, que dona fácilmente, creando un átomo cargado positivamente: un catión."
+  },
+  {
+    "number": 12,
+    "summary": "El magnesio es un elemento químico con símbolo Mg y número atómico 12. Es un sólido gris brillante que tiene un gran parecido físico con los otros cinco elementos de la segunda columna (Grupo 2, o metales alcalinotérreos) de la tabla periódica: cada uno tiene la misma configuración electrónica en su capa electrónica externa, lo que produce una estructura cristalina similar. El magnesio es el noveno elemento más abundante del universo."
+  },
+  {
+    "number": 13,
+    "summary": "El aluminio (o aluminio; ver diferentes terminaciones) es un elemento químico del grupo del boro con símbolo Al y número atómico 13. Es un metal dúctil, no magnético, blando, de color blanco plateado. El aluminio es el tercer elemento más abundante (después del oxígeno y el silicio) y el metal más abundante en la corteza terrestre."
+  },
+  {
+    "number": 14,
+    "summary": "El silicio es un elemento químico de símbolo Si y número atómico 14. Es un metaloide tetravalente, más reactivo que el germanio, el metaloide que se encuentra directamente debajo de él en la tabla. La controversia sobre el carácter del silicio se remonta a su descubrimiento."
+  },
+  {
+    "number": 15,
+    "summary": "El fósforo es un elemento químico con símbolo P y número atómico 15. Como elemento, el fósforo existe en dos formas principales: fósforo blanco y fósforo rojo, pero debido a su alta reactividad, nunca se encuentra como elemento libre en la Tierra. En cambio, los minerales que contienen fósforo casi siempre están presentes en su estado más oxidado, como rocas de fosfato inorgánico."
+  },
+  {
+    "number": 16,
+    "summary": "El azufre o azufre (ver diferencias ortográficas) es un elemento químico de símbolo S y número atómico 16. Es un no metal abundante y multivalente. En condiciones normales, los átomos de azufre forman moléculas octatómicas cíclicas con fórmula química S8."
+  },
+  {
+    "number": 17,
+    "summary": "El cloro es un elemento químico de símbolo Cl y número atómico 17. También tiene una masa atómica relativa de 35,5. El cloro pertenece al grupo de los halógenos (17) y es el segundo halógeno más ligero después del flúor."
+  },
+  {
+    "number": 18,
+    "summary": "El argón es un elemento químico de símbolo Ar y número atómico 18. Está en el grupo 18 de la tabla periódica y es un gas noble. El argón es el tercer gas más común en la atmósfera de la Tierra, con un 0,934% (9340 ppmv), lo que lo hace más del doble de abundante que el siguiente gas atmosférico más común, el vapor de agua (que promedia alrededor de 4000 ppmv, pero varía mucho), y 23 veces más abundante que el siguiente gas atmosférico sin condensación más común, el dióxido de carbono (400 ppmv), y más de 500 veces más abundante que el siguiente gas noble más común, el neón. (18 ppmv)."
+  },
+  {
+    "number": 19,
+    "summary": "El potasio es un elemento químico de símbolo K (derivado del neolatín, kalium) y número atómico 19. Se aisló por primera vez de la potasa, las cenizas de las plantas, de donde deriva su nombre. En la tabla periódica, el potasio es uno de los siete elementos de la columna (grupo) 1 (metales alcalinos): todos tienen un único electrón de valencia en su capa electrónica externa, al que renuncian fácilmente para crear un átomo con carga positiva, un catión, y se combinan con aniones para formar sales."
+  },
+  {
+    "number": 20,
+    "summary": "El calcio es un elemento químico con símbolo Ca y número atómico 20. El calcio es un metal alcalinotérreo de color gris blando, el quinto elemento más abundante por masa en la corteza terrestre. El ion Ca2+ es también el quinto ion disuelto más abundante en el agua de mar, tanto por molaridad como por masa, después del sodio, el cloruro, el magnesio y el sulfato."
+  },
+  {
+    "number": 21,
+    "summary": "El escandio es un elemento químico con símbolo Sc y número atómico 21. Un elemento de bloque D metálico de color blanco plateado, históricamente a veces se ha clasificado como un elemento de tierras raras, junto con el itrio y los lantanoides. Fue descubierto en 1879 mediante análisis espectral de los minerales euxenita y gadolinita de Escandinavia."
+  },
+  {
+    "number": 22,
+    "summary": "El titanio es un elemento químico de símbolo Ti y número atómico 22. Es un metal de transición brillante de color plateado, baja densidad y alta resistencia. Es altamente resistente a la corrosión del agua de mar, agua regia y cloro."
+  },
+  {
+    "number": 23,
+    "summary": "El vanadio es un elemento químico de símbolo V y número atómico 23. Es un metal de transición duro, de color gris plateado, dúctil y maleable. El elemento se encuentra en la naturaleza sólo en forma químicamente combinada, pero una vez aislado artificialmente, la formación de una capa de óxido estabiliza un poco el metal libre contra una mayor oxidación."
+  },
+  {
+    "number": 24,
+    "summary": "El cromo es un elemento químico con símbolo Cr y número atómico 24. Es el primer elemento del Grupo 6. Es un metal gris acerado, brillante, duro y quebradizo que requiere un alto pulido, resiste el deslustre y tiene un alto punto de fusión."
+  },
+  {
+    "number": 25,
+    "summary": "El manganeso es un elemento químico de símbolo Mn y número atómico 25. No se encuentra como elemento libre en la naturaleza; a menudo se encuentra en combinación con hierro y en muchos minerales. El manganeso es un metal con importantes usos industriales en aleaciones metálicas, particularmente en aceros inoxidables."
+  },
+  {
+    "number": 26,
+    "summary": "El hierro es un elemento químico de símbolo Fe (del latín:ferrum) y número atómico 26. Es un metal de la primera serie de transición. Es, en masa, el elemento más común en la Tierra y forma gran parte del núcleo exterior e interior de la Tierra."
+  },
+  {
+    "number": 27,
+    "summary": "El cobalto es un elemento químico con símbolo Co y número atómico 27. Al igual que el níquel, el cobalto en la corteza terrestre se encuentra sólo en forma químicamente combinada, salvo pequeños depósitos que se encuentran en aleaciones de hierro meteórico natural. El elemento libre, producido por fundición reductiva, es un metal duro, brillante y de color gris plateado."
+  },
+  {
+    "number": 28,
+    "summary": "El níquel es un elemento químico con símbolo Ni y número atómico 28. Es un metal brillante de color blanco plateado con un ligero tinte dorado. El níquel pertenece a los metales de transición y es duro y dúctil."
+  },
+  {
+    "number": 29,
+    "summary": "El cobre es un elemento químico de símbolo Cu (del latín: cuprum) y número atómico 29. Es un metal blando, maleable y dúctil con muy alta conductividad térmica y eléctrica. Una superficie recién expuesta de cobre puro tiene un color naranja rojizo."
+  },
+  {
+    "number": 30,
+    "summary": "El zinc, en el comercio también de fundición, es un elemento químico de símbolo Zn y número atómico 30. Es el primer elemento del grupo 12 de la tabla periódica. En algunos aspectos, el zinc es químicamente similar al magnesio: su ion es de tamaño similar y su único estado de oxidación común es +2."
+  },
+  {
+    "number": 31,
+    "summary": "El galio es un elemento químico con símbolo Ga y número atómico 31. El galio elemental no se encuentra en forma libre en la naturaleza, sino como compuestos de galio (III) que se encuentran en pequeñas cantidades en minerales de zinc y en bauxita. El galio es un metal blando y plateado, y el galio elemental es un sólido frágil a bajas temperaturas y se funde a 29,76 °C (85,57 °F) (ligeramente por encima de la temperatura ambiente)."
+  },
+  {
+    "number": 32,
+    "summary": "El germanio es un elemento químico con símbolo Ge y número atómico 32. Es un metaloide de color blanco grisáceo, duro y brillante en el grupo del carbono, químicamente similar a sus vecinos del grupo, el estaño y el silicio. El germanio purificado es un semiconductor, con una apariencia muy similar al silicio elemental."
+  },
+  {
+    "number": 33,
+    "summary": "El arsénico es un elemento químico con símbolo As y número atómico 33. El arsénico se encuentra en muchos minerales, generalmente junto con azufre y metales, y también como un cristal elemental puro. El arsénico es un metaloide."
+  },
+  {
+    "number": 34,
+    "summary": "El selenio es un elemento químico con símbolo Se y número atómico 34. Es un no metal con propiedades intermedias entre las de los elementos calcógenos adyacentes a la columna de la tabla periódica, azufre y telurio. Rara vez se presenta en su estado elemental en la naturaleza o como compuestos minerales puros."
+  },
+  {
+    "number": 35,
+    "summary": "El bromo (del griego antiguo: βρῶμος, brómos, que significa \"hedor\") es un elemento químico con símbolo Br y número atómico 35. Es un halógeno. El elemento fue aislado de forma independiente por dos químicos, Carl Jacob Löwig y Antoine Jerome Balard, en 1825-1826."
+  },
+  {
+    "number": 36,
+    "summary": "Criptón (del griego: κρυπτός kryptos \"el oculto\") es un elemento químico con símbolo Kr y número atómico 36. Es miembro del grupo 18 de elementos (gases nobles). El criptón, un gas noble incoloro, inodoro e insípido, se encuentra en pequeñas cantidades en la atmósfera, se aísla mediante destilación fraccionada de aire licuado y se utiliza a menudo con otros gases raros en lámparas fluorescentes."
+  },
+  {
+    "number": 37,
+    "summary": "El rubidio es un elemento químico de símbolo Rb y número atómico 37. El rubidio es un elemento metálico blando, de color blanco plateado, del grupo de los metales alcalinos, con una masa atómica de 85,4678. El rubidio elemental es muy reactivo y tiene propiedades similares a las de otros metales alcalinos, como una oxidación muy rápida en el aire."
+  },
+  {
+    "number": 38,
+    "summary": "El estroncio es un elemento químico con símbolo Sr y número atómico 38. Un metal alcalinotérreo, el estroncio es un elemento metálico blando de color blanco plateado o amarillento que es altamente reactivo químicamente. El metal se vuelve amarillo cuando se expone al aire."
+  },
+  {
+    "number": 39,
+    "summary": "El itrio es un elemento químico con símbolo Y y número atómico 39. Es un metal de transición metálico plateado químicamente similar a los lantánidos y a menudo se ha clasificado como un \"elemento de tierras raras\". El itrio casi siempre se encuentra combinado con los lantánidos en minerales de tierras raras y nunca se encuentra en la naturaleza como elemento libre."
+  },
+  {
+    "number": 40,
+    "summary": "El circonio es un elemento químico con símbolo Zr y número atómico 40. El nombre de circonio proviene del nombre del mineral circón, la fuente más importante de circonio. La palabra circón proviene de la palabra persa zargun زرگون, que significa \"color dorado\"."
+  },
+  {
+    "number": 41,
+    "summary": "El niobio, anteriormente columbio, es un elemento químico con símbolo Nb (antes Cb) y número atómico 41. Es un metal de transición dúctil, gris y blando, que a menudo se encuentra en el mineral pirocloro, la principal fuente comercial de niobio y columbita. El nombre proviene de la mitología griega: Niobe, hija de Tántalo ya que es muy similar al tantalio."
+  },
+  {
+    "number": 42,
+    "summary": "El molibdeno es un elemento químico con símbolo Mo y número atómico 42. El nombre proviene del neolatino molybdaenum, del griego antiguo Μόλυβδος molybdos, que significa plomo, ya que sus minerales se confundían con minerales de plomo. Los minerales de molibdeno han sido conocidos a lo largo de la historia, pero el elemento fue descubierto (en el sentido de diferenciarlo como una nueva entidad de las sales minerales de otros metales) en 1778 por Carl Wilhelm Scheele."
+  },
+  {
+    "number": 43,
+    "summary": "El tecnecio (/tɛkˈniːʃiəm/) es un elemento químico de símbolo Tc y número atómico 43. Es el elemento con el número atómico más bajo de la tabla periódica que no tiene isótopos estables: todas sus formas son radiactivas. Casi todo el tecnecio se produce sintéticamente y sólo se encuentran pequeñas cantidades en la naturaleza."
+  },
+  {
+    "number": 44,
+    "summary": "El rutenio es un elemento químico de símbolo Ru y número atómico 44. Es un metal de transición poco común que pertenece al grupo del platino de la tabla periódica. Al igual que los demás metales del grupo del platino, el rutenio es inerte a la mayoría de los demás productos químicos."
+  },
+  {
+    "number": 45,
+    "summary": "El rodio es un elemento químico con símbolo Rh y número atómico 45. Es un metal de transición poco común, de color blanco plateado, duro y químicamente inerte. Es miembro del grupo platino."
+  },
+  {
+    "number": 46,
+    "summary": "El paladio es un elemento químico con símbolo Pd y número atómico 46. Es un metal blanco plateado raro y brillante descubierto en 1803 por William Hyde Wollaston. Le puso el nombre del asteroide Palas, que a su vez lleva el nombre del epíteto de la diosa griega Atenea, adquirido por ella cuando mató a Palas."
+  },
+  {
+    "number": 47,
+    "summary": "La plata es un elemento químico con símbolo Ag (griego: άργυρος árguros, latín: argentum, ambos de la raíz indoeuropea *h₂erǵ- para \"gris\" o \"brillante\") y número atómico 47. Un metal de transición suave, blanco y brillante, posee la mayor conductividad eléctrica, conductividad térmica y reflectividad de cualquier metal. El metal se encuentra naturalmente en su forma pura y libre (plata nativa), como aleación con oro y otros metales, y en minerales como argentita y clorargirita."
+  },
+  {
+    "number": 48,
+    "summary": "El cadmio es un elemento químico con símbolo Cd y número atómico 48. Este metal blando, de color blanco azulado, es químicamente similar a los otros dos metales estables del grupo 12, el zinc y el mercurio. Al igual que el zinc, prefiere el estado de oxidación +2 en la mayoría de sus compuestos y al igual que el mercurio muestra un punto de fusión bajo en comparación con los metales de transición."
+  },
+  {
+    "number": 49,
+    "summary": "El indio es un elemento químico con símbolo In y número atómico 49. Es un elemento metálico de postransición que es raro en la corteza terrestre. El metal es muy blando, maleable y fácilmente fusible, con un punto de fusión superior al del sodio, pero inferior al del litio o el estaño."
+  },
+  {
+    "number": 50,
+    "summary": "El estaño es un elemento químico con el símbolo Sn (del latín: estaño) y número atómico 50. Es un metal del grupo principal en el grupo 14 de la tabla periódica. El estaño muestra una similitud química con los dos elementos vecinos del grupo 14, el germanio y el plomo, y tiene dos posibles estados de oxidación, +2 y el ligeramente más estable +4."
+  },
+  {
+    "number": 51,
+    "summary": "El antimonio es un elemento químico con símbolo Sb (del latín: stibium) y número atómico 51. Un metaloide gris brillante, se encuentra en la naturaleza principalmente como mineral de sulfuro estibina (Sb2S3). Los compuestos de antimonio se conocen desde la antigüedad y se utilizaban en cosmética; También se conocía el antimonio metálico, pero tras su descubrimiento se identificó erróneamente como plomo."
+  },
+  {
+    "number": 52,
+    "summary": "El telurio es un elemento químico con símbolo Te y número atómico 52. Es un metaloide de color blanco plateado, raro, frágil y levemente tóxico. El telurio está químicamente relacionado con el selenio y el azufre."
+  },
+  {
+    "number": 53,
+    "summary": "El yodo es un elemento químico de símbolo I y número atómico 53. El nombre proviene del griego ἰοειδής ioeidēs, que significa violeta o púrpura, debido al color del vapor de yodo. El yodo y sus compuestos se utilizan principalmente en nutrición e industrialmente en la producción de ácido acético y ciertos polímeros."
+  },
+  {
+    "number": 54,
+    "summary": "El xenón es un elemento químico con símbolo Xe y número atómico 54. Es un gas noble incoloro, denso e inodoro, que se encuentra en la atmósfera terrestre en pequeñas cantidades. Aunque generalmente no es reactivo, el xenón puede sufrir algunas reacciones químicas, como la formación de hexafluoroplatinato de xenón, el primer compuesto de gas noble que se sintetiza."
+  },
+  {
+    "number": 55,
+    "summary": "El cesio o cesio es un elemento químico con símbolo Cs y número atómico 55. Es un metal alcalino blando, dorado plateado con un punto de fusión de 28 °C (82 °F), lo que lo convierte en uno de los cinco metales elementales que son líquidos a temperatura ambiente o cerca de ella. El cesio es un metal alcalino y tiene propiedades físicas y químicas similares a las del rubidio y el potasio."
+  },
+  {
+    "number": 56,
+    "summary": "El bario es un elemento químico con símbolo Ba y número atómico 56. Es el quinto elemento del Grupo 2, un metal alcalinotérreo metálico plateado suave. Debido a su alta reactividad química, el bario nunca se encuentra en la naturaleza como elemento libre."
+  },
+  {
+    "number": 57,
+    "summary": "El lantano es un elemento químico metálico suave, dúctil, de color blanco plateado, con símbolo La y número atómico 57. Se empaña rápidamente cuando se expone al aire y es lo suficientemente blando como para cortarlo con un cuchillo. Dio su nombre a la serie de los lantánidos, un grupo de 15 elementos similares entre el lantano y el lutecio en la tabla periódica: a veces también se considera el primer elemento de los metales de transición del sexto período."
+  },
+  {
+    "number": 58,
+    "summary": "El cerio es un elemento químico de símbolo Ce y número atómico 58. Es un metal blando, plateado y dúctil que se oxida fácilmente en el aire. Cerio lleva el nombre del planeta enano Ceres (que a su vez lleva el nombre de la diosa romana de la agricultura)."
+  },
+  {
+    "number": 59,
+    "summary": "El praseodimio es un elemento químico con símbolo Pr y número atómico 59. El praseodimio es un metal blando, plateado, maleable y dúctil del grupo de los lantánidos. Es valorado por sus propiedades magnéticas, eléctricas, químicas y ópticas."
+  },
+  {
+    "number": 60,
+    "summary": "El neodimio es un elemento químico de símbolo Nd y número atómico 60. Es un metal plateado blando que se empaña con el aire. El neodimio fue descubierto en 1885 por el químico austriaco Carl Auer von Welsbach."
+  },
+  {
+    "number": 61,
+    "summary": "El prometio, originalmente prometheum, es un elemento químico de símbolo Pm y número atómico 61. Todos sus isótopos son radiactivos; es uno de los dos únicos elementos seguidos en la tabla periódica por elementos con formas estables, una distinción compartida con el tecnecio. Químicamente, el prometio es un lantánido que forma sales cuando se combina con otros elementos."
+  },
+  {
+    "number": 62,
+    "summary": "El samario es un elemento químico de símbolo Sm y número atómico 62. Es un metal plateado moderadamente duro que se oxida fácilmente en el aire. Al ser un miembro típico de la serie de los lantánidos, el samario suele adoptar el estado de oxidación +3."
+  },
+  {
+    "number": 63,
+    "summary": "El europio es un elemento químico con símbolo Eu y número atómico 63. Fue aislado en 1901 y lleva el nombre del continente europeo. Es un metal plateado moderadamente duro que se oxida fácilmente en el aire y el agua."
+  },
+  {
+    "number": 64,
+    "summary": "El gadolinio es un elemento químico de símbolo Gd y número atómico 64. Es un metal de tierras raras de color blanco plateado, maleable y dúctil. Se encuentra en la naturaleza sólo en forma combinada (sal)."
+  },
+  {
+    "number": 65,
+    "summary": "El terbio es un elemento químico de símbolo Tb y número atómico 65. Es un metal de tierras raras de color blanco plateado que es maleable, dúctil y lo suficientemente blando como para cortarlo con un cuchillo. El terbio nunca se encuentra en la naturaleza como elemento libre, pero está contenido en muchos minerales, incluidos cerita, gadolinita, monacita, xenotima y euxenita."
+  },
+  {
+    "number": 66,
+    "summary": "El disprosio es un elemento químico con el símbolo Dy y número atómico 66. Es un elemento de tierras raras con un brillo metálico plateado. El disprosio nunca se encuentra en la naturaleza como elemento libre, aunque se encuentra en varios minerales, como la xenotima."
+  },
+  {
+    "number": 67,
+    "summary": "El holmio es un elemento químico con símbolo Ho y número atómico 67. Como parte de la serie de los lantánidos, el holmio es un elemento de tierras raras. El holmio fue descubierto por el químico sueco Per Theodor Cleve."
+  },
+  {
+    "number": 68,
+    "summary": "El erbio es un elemento químico de la serie de los lantánidos, con símbolo Er y número atómico 68. Un metal sólido de color blanco plateado cuando se aísla artificialmente, el erbio natural siempre se encuentra en combinación química con otros elementos en la Tierra. Como tal, es un elemento de tierra rara que está asociado con varios otros elementos raros en el mineral gadolinita de Ytterby en Suecia, donde se descubrieron itrio, iterbio y terbio."
+  },
+  {
+    "number": 69,
+    "summary": "El tulio es un elemento químico con símbolo Tm y número atómico 69. Es el decimotercer y antepenúltimo (tercero último) elemento de la serie de los lantánidos. Al igual que los otros lantánidos, el estado de oxidación más común es +3, observado en sus óxidos, haluros y otros compuestos."
+  },
+  {
+    "number": 70,
+    "summary": "El iterbio es un elemento químico de símbolo Yb y número atómico 70. Es el decimocuarto y penúltimo elemento de la serie de los lantánidos, que es la base de la estabilidad relativa de su estado de oxidación +2. Sin embargo, al igual que los otros lantánidos, su estado de oxidación más común es +3, observado en sus óxidos, haluros y otros compuestos."
+  },
+  {
+    "number": 71,
+    "summary": "El lutecio es un elemento químico con símbolo Lu y número atómico 71. Es un metal blanco plateado que resiste la corrosión en aire seco, pero no en aire húmedo. Se considera el primer elemento de los metales de transición del sexto período y el último elemento de la serie de los lantánidos, y tradicionalmente se cuenta entre las tierras raras."
+  },
+  {
+    "number": 72,
+    "summary": "El hafnio es un elemento químico con símbolo Hf y número atómico 72. El hafnio, un metal de transición tetravalente, brillante, de color gris plateado, se parece químicamente al circonio y se encuentra en minerales de circonio. Su existencia fue predicha por Dmitri Mendeleev en 1869, aunque no fue identificado hasta 1923, lo que lo convirtió en el penúltimo elemento estable descubierto (el renio fue identificado dos años después)."
+  },
+  {
+    "number": 73,
+    "summary": "El tantalio es un elemento químico de símbolo Ta y número atómico 73. Anteriormente conocido como tantalio, su nombre proviene de Tantalus, un antihéroe de la mitología griega. El tantalio es un metal de transición brillante, duro, de color gris azulado y muy resistente a la corrosión."
+  },
+  {
+    "number": 74,
+    "summary": "El tungsteno, también conocido como wolframio, es un elemento químico con símbolo W y número atómico 74. La palabra tungsteno proviene del idioma sueco tungsten, que se traduce directamente como piedra pesada. Su nombre en sueco es volfram, sin embargo, para distinguirlo de la scheelita, que en sueco también se llama tungsteno."
+  },
+  {
+    "number": 75,
+    "summary": "El renio es un elemento químico con símbolo Re y número atómico 75. Es un metal de transición pesado, de tercera fila, de color blanco plateado, del grupo 7 de la tabla periódica. Con una concentración promedio estimada de 1 parte por mil millones (ppb), el renio es uno de los elementos más raros en la corteza terrestre."
+  },
+  {
+    "number": 76,
+    "summary": "El osmio (del griego osme (ὀσμή) que significa \"olor\") es un elemento químico con símbolo Os y número atómico 76. Es un metal de transición duro, quebradizo y de color blanco azulado del grupo del platino que se encuentra como oligoelemento en aleaciones, principalmente en minerales de platino. El osmio es el elemento natural más denso, con una densidad de 22,59 g/cm3."
+  },
+  {
+    "number": 77,
+    "summary": "El iridio es un elemento químico con símbolo Ir y número atómico 77. Al iridio, un metal de transición de color blanco plateado muy duro, quebradizo, del grupo del platino, generalmente se le atribuye ser el segundo elemento más denso (después del osmio) según la densidad medida, aunque los cálculos que involucran las redes espaciales de los elementos muestran que el iridio es más denso. También es el metal más resistente a la corrosión, incluso a temperaturas de hasta 2000 °C. Aunque sólo ciertas sales fundidas y halógenos son corrosivos para el iridio sólido, el polvo de iridio finamente dividido es mucho más reactivo y puede ser inflamable."
+  },
+  {
+    "number": 78,
+    "summary": "El platino es un elemento químico con símbolo Pt y número atómico 78. Es un metal de transición de color blanco grisáceo, precioso, denso, maleable, dúctil, altamente poco reactivo. Su nombre se deriva del término español platina, que se traduce literalmente como \"pequeña plata\"."
+  },
+  {
+    "number": 79,
+    "summary": "El oro es un elemento químico de símbolo Au (del latín:aurum) y número atómico 79. En su forma más pura, es un metal brillante, de color amarillo ligeramente rojizo, denso, blando, maleable y dúctil. Químicamente, el oro es un metal de transición y un elemento del grupo 11."
+  },
+  {
+    "number": 80,
+    "summary": "El mercurio es un elemento químico con símbolo Hg y número atómico 80. Se le conoce comúnmente como azogue y anteriormente se llamaba hidrargiro (/haɪˈdrɑːrdʒərəm/). El mercurio, un elemento pesado y plateado de bloque D, es el único elemento metálico que es líquido en condiciones estándar de temperatura y presión; El único otro elemento líquido en estas condiciones es el bromo, aunque metales como el cesio, el galio y el rubidio se funden justo por encima de la temperatura ambiente."
+  },
+  {
+    "number": 81,
+    "summary": "El talio es un elemento químico de símbolo Tl y número atómico 81. Este metal suave y gris de post-transición no se encuentra libre en la naturaleza. Cuando está aislado, se parece al estaño, pero se decolora cuando se expone al aire."
+  },
+  {
+    "number": 82,
+    "summary": "El plomo (/lɛd/) es un elemento químico del grupo del carbono con símbolo Pb (del latín: plumbum) y número atómico 82. El plomo es un metal de post-transición blando, maleable y pesado. El plomo metálico tiene un color blanco azulado después de ser recién cortado, pero pronto se empaña y adquiere un color grisáceo opaco cuando se expone al aire."
+  },
+  {
+    "number": 83,
+    "summary": "El bismuto es un elemento químico con símbolo Bi y número atómico 83. El bismuto, un metal pentavalente de post-transición, químicamente se parece al arsénico y al antimonio. El bismuto elemental puede producirse de forma natural, aunque sus sulfuros y óxidos forman importantes minerales comerciales."
+  },
+  {
+    "number": 84,
+    "summary": "El polonio es un elemento químico de símbolo Po y número atómico 84, descubierto en 1898 por Marie Curie y Pierre Curie. El polonio, un elemento raro y altamente radiactivo sin isótopos estables, es químicamente similar al bismuto y al telurio, y se encuentra en los minerales de uranio. Las aplicaciones del polonio son pocas."
+  },
+  {
+    "number": 85,
+    "summary": "El astato es un elemento químico radiactivo muy raro con el símbolo químico At y número atómico 85. Se produce en la Tierra como producto de la desintegración de varios elementos más pesados. Todos sus isótopos son de vida corta; el más estable es el astato-210, con una vida media de 8,1 horas."
+  },
+  {
+    "number": 86,
+    "summary": "El radón es un elemento químico con símbolo Rn y número atómico 86. Es un gas noble radiactivo, incoloro, inodoro e insípido, que se produce naturalmente como producto de la desintegración del radio. Su isótopo más estable, el 222Rn, tiene una vida media de 3,8 días."
+  },
+  {
+    "number": 87,
+    "summary": "El francio es un elemento químico con símbolo Fr y número atómico 87. Solía ​​​​conocerse como eka-cesio y actinio K. Es el segundo elemento menos electronegativo, solo detrás del cesio. El francio es un metal altamente radiactivo que se descompone en astato, radio y radón."
+  },
+  {
+    "number": 88,
+    "summary": "El radio es un elemento químico de símbolo Ra y número atómico 88. Es el sexto elemento del grupo 2 de la tabla periódica, también conocidos como metales alcalinotérreos. El radio puro es casi incoloro, pero se combina fácilmente con nitrógeno (en lugar de oxígeno) al exponerse al aire, formando una capa superficial negra de nitruro de radio (Ra3N2)."
+  },
+  {
+    "number": 89,
+    "summary": "El actinio es un elemento químico radiactivo de símbolo Ac (no confundir con la abreviatura de grupo acetilo) y número atómico 89, que fue descubierto en 1899. Fue el primer elemento radiactivo no primordial aislado. El polonio, el radio y el radón se observaron antes que el actinio, pero no fueron aislados hasta 1902."
+  },
+  {
+    "number": 90,
+    "summary": "El torio es un elemento químico con símbolo Th y número atómico 90. Un metal actínido radiactivo, el torio es uno de los dos únicos elementos significativamente radiactivos que todavía se encuentran naturalmente en grandes cantidades como elemento primordial (el otro es el uranio). Fue descubierto en 1828 por el reverendo noruego y mineralogista aficionado Morten Thrane Esmark e identificado por el químico sueco Jöns Jakob Berzelius, quien le puso el nombre de Thor, el dios nórdico del trueno."
+  },
+  {
+    "number": 91,
+    "summary": "El protactinio es un elemento químico con símbolo Pa y número atómico 91. Es un metal denso de color gris plateado que reacciona fácilmente con oxígeno, vapor de agua y ácidos inorgánicos. Forma varios compuestos químicos donde el protactinio suele estar presente en el estado de oxidación +5, pero también puede asumir estados +4 e incluso +2 o +3."
+  },
+  {
+    "number": 92,
+    "summary": "El uranio es un elemento químico de símbolo U y número atómico 92. Es un metal de color blanco plateado de la serie de actínidos de la tabla periódica. Un átomo de uranio tiene 92 protones y 92 electrones, de los cuales 6 son electrones de valencia."
+  },
+  {
+    "number": 93,
+    "summary": "El neptunio es un elemento químico con símbolo Np y número atómico 93. Un metal actínido radiactivo, el neptunio es el primer elemento transuránico. Su posición en la tabla periódica justo después del uranio, que lleva el nombre del planeta Urano, llevó a que recibiera el nombre de Neptuno, el siguiente planeta después de Urano."
+  },
+  {
+    "number": 94,
+    "summary": "El plutonio es un elemento químico radiactivo transuránico con símbolo Pu y número atómico 94. Es un metal actínido de apariencia gris plateada que se empaña cuando se expone al aire y forma una capa opaca cuando se oxida. El elemento normalmente presenta seis alótropos y cuatro estados de oxidación."
+  },
+  {
+    "number": 95,
+    "summary": "El americio es un elemento químico transuránico radiactivo con símbolo Am y número atómico 95. Este miembro de la serie de actínidos se encuentra en la tabla periódica bajo el elemento lantánido europio y, por lo tanto, por analogía, recibió el nombre de América. El americio fue producido por primera vez en 1944 por el grupo de Glenn T. Seaborg de Berkeley, California, en el laboratorio metalúrgico de la Universidad de Chicago."
+  },
+  {
+    "number": 96,
+    "summary": "El curio es un elemento químico radiactivo transuránico con símbolo Cm y número atómico 96. Este elemento de la serie de actínidos debe su nombre a Marie y Pierre Curie, ambos conocidos por sus investigaciones sobre la radiactividad. El curio fue producido e identificado intencionalmente por primera vez en julio de 1944 por el grupo de Glenn T. Seaborg en la Universidad de California, Berkeley."
+  },
+  {
+    "number": 97,
+    "summary": "El berkelio es un elemento químico radiactivo transuránico con símbolo Bk y número atómico 97. Es miembro de la serie de elementos actínidos y transuránicos. Lleva el nombre de la ciudad de Berkeley, California, donde se encontraba el Laboratorio de Radiación de la Universidad de California, donde fue descubierto en diciembre de 1949."
+  },
+  {
+    "number": 98,
+    "summary": "El californio es un elemento químico metálico radiactivo con símbolo Cf y número atómico 98. El elemento se fabricó por primera vez en 1950 en el Laboratorio de Radiación de la Universidad de California en Berkeley, bombardeando curio con partículas alfa (iones de helio-4). Es un elemento actínido, el sexto elemento transuránico sintetizado, y tiene la segunda masa atómica más alta de todos los elementos que se han producido en cantidades lo suficientemente grandes como para verlos a simple vista (después del einstenio)."
+  },
+  {
+    "number": 99,
+    "summary": "El einstenio es un elemento sintético de símbolo Es y número atómico 99. Es el séptimo elemento transuránico y un actínido. El einstenio fue descubierto como componente de los restos de la explosión de la primera bomba de hidrógeno en 1952 y recibió su nombre de Albert Einstein."
+  },
+  {
+    "number": 100,
+    "summary": "El fermio es un elemento sintético de símbolo Fm y número atómico 100. Es miembro de la serie de actínidos. Es el elemento más pesado que se puede formar mediante bombardeo de neutrones de elementos más ligeros y, por tanto, el último elemento que se puede preparar en cantidades macroscópicas, aunque todavía no se ha preparado fermio metálico puro."
+  },
+  {
+    "number": 101,
+    "summary": "El mendelevio es un elemento sintético con símbolo químico Md (anteriormente Mv) y número atómico 101. Un elemento transuránico radiactivo metálico de la serie de los actínidos, es el primer elemento que actualmente no se puede producir en cantidades macroscópicas mediante bombardeo de neutrones de elementos más ligeros. Es el antepenúltimo actínido y el noveno elemento transuránico."
+  },
+  {
+    "number": 102,
+    "summary": "El Nobelio es un elemento químico sintético de símbolo No y número atómico 102. Lleva el nombre de Alfred Nobel, el inventor de la dinamita y benefactor de la ciencia. Un metal radiactivo, es el décimo elemento transuránico y el penúltimo miembro de la serie de actínidos."
+  },
+  {
+    "number": 103,
+    "summary": "El lawrencio es un elemento químico sintético con símbolo químico Lr (anteriormente Lw) y número atómico 103. Lleva el nombre de Ernest Lawrence, inventor del ciclotrón, un dispositivo que se utilizó para descubrir muchos elementos radiactivos artificiales. Un metal radiactivo, el lawrencio es el undécimo elemento transuránico y también es el último miembro de la serie de actínidos."
+  },
+  {
+    "number": 104,
+    "summary": "Rutherfordio es un elemento químico de símbolo Rf y número atómico 104, llamado así en honor al físico Ernest Rutherford. Es un elemento sintético (elemento que se puede crear en un laboratorio pero que no se encuentra en la naturaleza) y radiactivo; El isótopo más estable conocido, el 267Rf, tiene una vida media de aproximadamente 1,3 horas. En la tabla periódica de elementos, es un elemento del bloque d y el segundo de la cuarta fila, elementos de transición."
+  },
+  {
+    "number": 105,
+    "summary": "El dubnio es un elemento químico de símbolo Db y número atómico 105. Lleva el nombre de la ciudad de Dubna en Rusia (al norte de Moscú), donde se produjo por primera vez. Es un elemento sintético (elemento que se puede crear en un laboratorio pero que no se encuentra en la naturaleza) y radiactivo; El isótopo más estable conocido, el dubnio-268, tiene una vida media de aproximadamente 28 horas."
+  },
+  {
+    "number": 106,
+    "summary": "El seaborgio es un elemento sintético de símbolo Sg y número atómico 106. Su isótopo más estable, el 271Sg, tiene una vida media de 1,9 minutos. Un isótopo descubierto más recientemente, el 269Sg, tiene una vida media potencialmente ligeramente más larga (ca."
+  },
+  {
+    "number": 107,
+    "summary": "El bohrio es un elemento químico de símbolo Bh y número atómico 107. Lleva el nombre del físico danés Niels Bohr. Es un elemento sintético (elemento que se puede crear en un laboratorio pero que no se encuentra en la naturaleza) y radiactivo; el isótopo más estable conocido, el 270Bh, tiene una vida media de aproximadamente 61 segundos."
+  },
+  {
+    "number": 108,
+    "summary": "El hasio es un elemento químico de símbolo Hs y número atómico 108, que lleva el nombre del estado alemán de Hesse. Es un elemento sintético (elemento que se puede crear en un laboratorio pero que no se encuentra en la naturaleza) y radiactivo; el isótopo más estable conocido, el 269Hs, tiene una vida media de aproximadamente 9,7 segundos, aunque un estado metaestable no confirmado, 277mHs, puede tener una vida media más larga, de unos 130 segundos. Hasta la fecha se han sintetizado más de 100 átomos de hasio."
+  },
+  {
+    "number": 109,
+    "summary": "El meitnerio es un elemento químico de símbolo Mt y número atómico 109. Es un elemento sintético extremadamente radiactivo (un elemento que no se encuentra en la naturaleza y que se puede crear en un laboratorio). El isótopo más estable conocido, el meitnerio-278, tiene una vida media de 7,6 segundos."
+  },
+  {
+    "number": 110,
+    "summary": "El darmstadtio es un elemento químico de símbolo Ds y número atómico 110. Es un elemento sintético extremadamente radiactivo. El isótopo más estable conocido, el darmstadtio-281, tiene una vida media de aproximadamente 10 segundos."
+  },
+  {
+    "number": 111,
+    "summary": "El roentgenio es un elemento químico de símbolo Rg y número atómico 111. Es un elemento sintético extremadamente radiactivo (un elemento que se puede crear en un laboratorio pero que no se encuentra en la naturaleza); el isótopo más estable conocido, el roentgenio-282, tiene una vida media de 2,1 minutos. Roentgenium fue creado por primera vez en 1994 por el Centro GSI Helmholtz para la Investigación de Iones Pesados ​​cerca de Darmstadt, Alemania."
+  },
+  {
+    "number": 112,
+    "summary": "El copernicio es un elemento químico de símbolo Cn y número atómico 112. Es un elemento sintético extremadamente radiactivo que sólo puede crearse en un laboratorio. El isótopo más estable conocido, el copernicio-285, tiene una vida media de aproximadamente 29 segundos, pero es posible que este isótopo de copernicio tenga un isómero nuclear con una vida media más larga, 8,9 min."
+  },
+  {
+    "number": 113,
+    "summary": "El nihonio es un elemento químico con número atómico 113. Tiene un símbolo Nh. Es un elemento sintético (un elemento que se puede crear en un laboratorio pero que no se encuentra en la naturaleza) y es extremadamente radiactivo; su isótopo más estable conocido, el nihonio-286, tiene una vida media de 20 segundos."
+  },
+  {
+    "number": 114,
+    "summary": "El flerovio es un elemento químico artificial superpesado de símbolo Fl y número atómico 114. Es un elemento sintético extremadamente radiactivo. El elemento lleva el nombre del Laboratorio Flerov de Reacciones Nucleares del Instituto Conjunto de Investigación Nuclear en Dubna, Rusia, donde se descubrió el elemento en 1998."
+  },
+  {
+    "number": 115,
+    "summary": "Moscovio es el nombre de un elemento superpesado sintético de la tabla periódica que tiene el símbolo Mc y tiene el número atómico 115. Es un elemento extremadamente radiactivo; su isótopo más estable conocido, el moscovio-289, tiene una vida media de sólo 220 milisegundos. También se le conoce como eka-bismuto o simplemente elemento 115."
+  },
+  {
+    "number": 116,
+    "summary": "El livermorio (Lv), elemento 116, es sintético y muy radiactivo. Se creó por primera vez en un laboratorio en 2000 gracias a la colaboración entre el Laboratorio Nacional Lawrence Livermore, en Estados Unidos, y el Instituto Conjunto de Investigación Nuclear de Dubná, en Rusia."
+  },
+  {
+    "number": 117,
+    "summary": "El teneso (Ts), elemento 117, es sintético y superpesado. Los científicos lo produjeron por primera vez en 2010. Es muy inestable y sus átomos duran poco tiempo antes de desintegrarse."
+  },
+  {
+    "number": 118,
+    "summary": "El oganesón (Og), elemento 118, es sintético y ocupa el grupo de los gases nobles. Se han producido muy pocos átomos y es extremadamente inestable, por lo que sus propiedades se estudian mediante experimentos."
+  }
+]
